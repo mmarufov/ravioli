@@ -11,8 +11,8 @@ A little pond for **macOS**, built in Swift and Metal. Race through seven stars,
 You’ll need an **Apple silicon Mac running macOS 15 or later** and Xcode with the macOS SDK and Swift compiler available in Terminal.
 
 ```sh
-git clone https://github.com/mmarufov/ravioli.git
-cd ravioli
+git clone https://github.com/mmarufov/after-rain-harbor.git
+cd after-rain-harbor
 ./build.sh
 open "After Rain Harbor.app"
 ```
