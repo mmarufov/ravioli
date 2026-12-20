@@ -1,0 +1,6 @@
+.context/
+*.app/
+.DS_Store
+*.zip
+*.mp4
+__pycache__/
